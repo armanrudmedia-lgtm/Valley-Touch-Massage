@@ -1,0 +1,1145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valley Touch Massage | Swedish & Deep Tissue Massage in North Hollywood, CA</title>
+  <meta name="description" content="Valley Touch Massage offers professional Swedish and Deep Tissue massage in North Hollywood, CA. Private studio, by appointment only. Book online today." />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --cream: #f5f0e8;
+      --warm-white: #faf8f4;
+      --sage: #8a9e8c;
+      --dark-sage: #5c7260;
+      --charcoal: #2a2a2a;
+      --warm-gray: #6b6560;
+      --gold: #b8986a;
+      --light-gold: #d4b896;
+      --border: rgba(138,158,140,0.25);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--warm-white);
+      color: var(--charcoal);
+      overflow-x: hidden;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 3rem;
+      background: rgba(250,248,244,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      animation: fadeDown 0.8s ease both;
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      color: var(--charcoal);
+      text-decoration: none;
+    }
+
+    .nav-logo span { color: var(--dark-sage); font-style: italic; }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--warm-gray);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover { color: var(--dark-sage); }
+
+    .nav-cta {
+      background: var(--dark-sage);
+      color: #fff !important;
+      padding: 0.6rem 1.4rem;
+      border-radius: 2px;
+      letter-spacing: 0.14em !important;
+      transition: background 0.3s !important;
+    }
+
+    .nav-cta:hover { background: var(--charcoal) !important; color: #fff !important; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-left {
+      background: var(--charcoal);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 8rem 5rem 5rem 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-left::before {
+      content: '';
+      position: absolute;
+      top: -50%; left: -50%;
+      width: 200%; height: 200%;
+      background: radial-gradient(ellipse at 60% 40%, rgba(92,114,96,0.18) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-tag {
+      font-size: 0.72rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 2rem;
+      animation: fadeUp 0.9s 0.3s ease both;
+    }
+
+    .hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(3.5rem, 6vw, 5.5rem);
+      font-weight: 300;
+      line-height: 1.05;
+      color: var(--cream);
+      margin-bottom: 2rem;
+      animation: fadeUp 0.9s 0.5s ease both;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--light-gold);
+    }
+
+    .hero-sub {
+      font-size: 0.92rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: rgba(245,240,232,0.65);
+      max-width: 340px;
+      margin-bottom: 3rem;
+      animation: fadeUp 0.9s 0.7s ease both;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      animation: fadeUp 0.9s 0.9s ease both;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      padding: 0.9rem 2.2rem;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .btn-primary:hover { background: var(--dark-sage); transform: translateY(-1px); }
+
+    .btn-secondary {
+      display: inline-block;
+      border: 1px solid rgba(245,240,232,0.3);
+      color: var(--cream);
+      padding: 0.9rem 2.2rem;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: border-color 0.3s, background 0.3s;
+    }
+
+    .btn-secondary:hover { border-color: var(--sage); background: rgba(138,158,140,0.1); }
+
+    .hero-right {
+      background: var(--sage);
+      position: relative;
+      overflow: hidden;
+      animation: fadeIn 1.2s 0.4s ease both;
+    }
+
+    .hero-right::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(92,114,96,0.4) 0%, transparent 50%, rgba(42,42,42,0.3) 100%);
+    }
+
+    .hero-img-placeholder {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-right-content {
+      position: absolute;
+      bottom: 3rem;
+      left: 3rem;
+      right: 3rem;
+      z-index: 2;
+      animation: fadeUp 0.9s 1s ease both;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: rgba(250,248,244,0.12);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(250,248,244,0.2);
+      padding: 0.7rem 1.2rem;
+      border-radius: 2px;
+      color: var(--cream);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+    }
+
+    .hero-badge-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--light-gold);
+      animation: pulse 2s infinite;
+    }
+
+    /* DIVIDER */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      padding: 0 3rem;
+      margin: 4rem 0;
+    }
+
+    .divider-line { flex: 1; height: 1px; background: var(--border); }
+    .divider-icon { color: var(--sage); font-size: 1.2rem; }
+
+    /* STATS STRIP */
+    .stats-strip {
+      background: var(--charcoal);
+      padding: 2.5rem 5rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .stat-item { padding: 1rem; }
+
+    .stat-number {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.8rem;
+      font-weight: 300;
+      color: var(--light-gold);
+      display: block;
+    }
+
+    .stat-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(245,240,232,0.5);
+      margin-top: 0.3rem;
+    }
+
+    /* ABOUT */
+    .about {
+      padding: 7rem 5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+      align-items: center;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 1.5rem;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-weight: 300;
+      line-height: 1.15;
+      color: var(--charcoal);
+      margin-bottom: 1.5rem;
+    }
+
+    .section-title em { font-style: italic; color: var(--dark-sage); }
+
+    .section-body {
+      font-size: 0.95rem;
+      font-weight: 300;
+      line-height: 1.9;
+      color: var(--warm-gray);
+      margin-bottom: 1.5rem;
+    }
+
+    .about-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      margin-top: 2rem;
+    }
+
+    .about-features li {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 0.88rem;
+      color: var(--warm-gray);
+      font-weight: 300;
+    }
+
+    .feature-check {
+      width: 20px; height: 20px;
+      border-radius: 50%;
+      background: var(--sage);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.65rem;
+      flex-shrink: 0;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-card {
+      background: var(--charcoal);
+      border-radius: 4px;
+      padding: 3rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .about-card::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 60%; height: 100%;
+      background: radial-gradient(ellipse at right, rgba(138,158,140,0.15) 0%, transparent 70%);
+    }
+
+    .about-card-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 300;
+      font-style: italic;
+      color: var(--cream);
+      line-height: 1.5;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .about-card-sig {
+      font-size: 0.78rem;
+      letter-spacing: 0.15em;
+      color: var(--light-gold);
+      text-transform: uppercase;
+    }
+
+    .about-accent-box {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      width: 120px;
+      height: 120px;
+      background: var(--sage);
+      opacity: 0.15;
+      border-radius: 2px;
+    }
+
+    /* SERVICES */
+    .services {
+      background: var(--cream);
+      padding: 7rem 5rem;
+    }
+
+    .services-header {
+      text-align: center;
+      max-width: 580px;
+      margin: 0 auto 5rem;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background: var(--warm-white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 3rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 3px;
+      background: linear-gradient(90deg, var(--sage), var(--light-gold));
+    }
+
+    .service-icon {
+      width: 48px; height: 48px;
+      background: var(--cream);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      font-size: 1.4rem;
+    }
+
+    .service-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: var(--charcoal);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-tagline {
+      font-size: 0.78rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 1.2rem;
+    }
+
+    .service-desc {
+      font-size: 0.9rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--warm-gray);
+      margin-bottom: 2rem;
+    }
+
+    .service-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 300;
+      color: var(--charcoal);
+    }
+
+    .service-price span {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.78rem;
+      color: var(--warm-gray);
+      font-weight: 300;
+      margin-left: 0.3rem;
+    }
+
+    /* HOW IT WORKS */
+    .how {
+      padding: 7rem 5rem;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .how-header { text-align: center; max-width: 500px; margin: 0 auto 5rem; }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .step {
+      background: var(--warm-white);
+      padding: 3.5rem 2.5rem;
+      position: relative;
+    }
+
+    .step-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      font-weight: 300;
+      color: var(--cream);
+      line-height: 1;
+      margin-bottom: 1.5rem;
+    }
+
+    .step-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--charcoal);
+      margin-bottom: 0.8rem;
+    }
+
+    .step-desc {
+      font-size: 0.88rem;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--warm-gray);
+    }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      background: var(--charcoal);
+      padding: 7rem 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .testimonials::before {
+      content: '';
+      position: absolute;
+      top: -30%; left: -10%;
+      width: 60%; height: 160%;
+      background: radial-gradient(ellipse, rgba(92,114,96,0.12) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .testimonials-header { text-align: center; margin-bottom: 4rem; }
+    .testimonials-header .section-label { color: var(--sage); }
+    .testimonials-header .section-title { color: var(--cream); }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .testimonial-card {
+      background: rgba(245,240,232,0.05);
+      border: 1px solid rgba(245,240,232,0.1);
+      border-radius: 4px;
+      padding: 2.5rem;
+      transition: background 0.3s;
+    }
+
+    .testimonial-card:hover { background: rgba(245,240,232,0.08); }
+
+    .t-stars { color: var(--light-gold); font-size: 0.9rem; margin-bottom: 1.2rem; }
+
+    .t-quote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-style: italic;
+      font-weight: 300;
+      color: var(--cream);
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+
+    .t-author {
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--sage);
+    }
+
+    /* BOOKING */
+    .booking {
+      padding: 7rem 5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+      align-items: center;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .booking-form {
+      background: var(--cream);
+      border-radius: 4px;
+      padding: 3rem;
+      border: 1px solid var(--border);
+    }
+
+    .form-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 400;
+      color: var(--charcoal);
+      margin-bottom: 0.5rem;
+    }
+
+    .form-sub {
+      font-size: 0.85rem;
+      color: var(--warm-gray);
+      font-weight: 300;
+      margin-bottom: 2rem;
+    }
+
+    .form-group { margin-bottom: 1.2rem; }
+
+    .form-group label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--warm-gray);
+      margin-bottom: 0.5rem;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 0.85rem 1rem;
+      background: var(--warm-white);
+      border: 1px solid var(--border);
+      border-radius: 2px;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 300;
+      color: var(--charcoal);
+      outline: none;
+      transition: border-color 0.3s;
+      appearance: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus { border-color: var(--sage); }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+    .btn-book {
+      width: 100%;
+      background: var(--dark-sage);
+      color: #fff;
+      padding: 1rem;
+      border: none;
+      border-radius: 2px;
+      font-family: 'Jost', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      cursor: pointer;
+      margin-top: 1rem;
+      transition: background 0.3s;
+    }
+
+    .btn-book:hover { background: var(--charcoal); }
+
+    .booking-info { }
+
+    .info-item {
+      display: flex;
+      gap: 1.2rem;
+      align-items: flex-start;
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-item:last-child { border-bottom: none; }
+
+    .info-icon {
+      width: 44px; height: 44px;
+      background: var(--cream);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .info-text-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 400;
+      color: var(--charcoal);
+      margin-bottom: 0.3rem;
+    }
+
+    .info-text-body {
+      font-size: 0.85rem;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--warm-gray);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--charcoal);
+      padding: 4rem 5rem 2rem;
+      border-top: 1px solid rgba(245,240,232,0.08);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 4rem;
+      margin-bottom: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(245,240,232,0.08);
+    }
+
+    .footer-brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      color: var(--cream);
+      margin-bottom: 1rem;
+    }
+
+    .footer-brand span { font-style: italic; color: var(--light-gold); }
+
+    .footer-tagline {
+      font-size: 0.85rem;
+      font-weight: 300;
+      color: rgba(245,240,232,0.45);
+      line-height: 1.7;
+      max-width: 280px;
+    }
+
+    .footer-col-title {
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-col ul { list-style: none; }
+
+    .footer-col ul li {
+      margin-bottom: 0.7rem;
+    }
+
+    .footer-col ul li a {
+      font-size: 0.88rem;
+      font-weight: 300;
+      color: rgba(245,240,232,0.5);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-col ul li a:hover { color: var(--cream); }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-copy {
+      font-size: 0.78rem;
+      color: rgba(245,240,232,0.3);
+      font-weight: 300;
+    }
+
+    .footer-area {
+      font-size: 0.78rem;
+      color: var(--sage);
+      font-weight: 300;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    /* SCROLL REVEALS */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* MOBILE */
+    @media (max-width: 900px) {
+      nav { padding: 1.2rem 1.5rem; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; }
+      .hero-left { padding: 7rem 2rem 3rem; min-height: 70vh; }
+      .hero-right { min-height: 45vh; }
+      .stats-strip { grid-template-columns: repeat(3,1fr); padding: 2rem 1.5rem; }
+      .about, .booking { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
+      .services { padding: 4rem 1.5rem; }
+      .services-grid { grid-template-columns: 1fr; }
+      .how { padding: 4rem 1.5rem; }
+      .steps { grid-template-columns: 1fr; }
+      .testimonials { padding: 4rem 1.5rem; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; gap: 2rem; }
+      footer { padding: 3rem 1.5rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Valley <span>Touch</span> Massage</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#booking" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-tag">North Hollywood, California</p>
+    <h1 class="hero-title">
+      Relax.<br>
+      <em>Restore.</em><br>
+      Recover.
+    </h1>
+    <p class="hero-sub">
+      Professional Swedish & Deep Tissue massage in a private, calm studio — tailored entirely to what your body needs today.
+    </p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary">Book Your Session</a>
+      <a href="#services" class="btn-secondary">View Services</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <!-- Placeholder background — replace with your photo -->
+    <div style="width:100%;height:100%;background:linear-gradient(160deg,#6b7d6d 0%,#3d4e3e 40%,#2a2a2a 100%);display:flex;align-items:center;justify-content:center;">
+      <div style="text-align:center;color:rgba(245,240,232,0.25);">
+        <div style="font-size:4rem;margin-bottom:1rem;">🌿</div>
+        <div style="font-family:'Jost',sans-serif;font-size:0.75rem;letter-spacing:0.2em;text-transform:uppercase;">Add Your Photo Here</div>
+      </div>
+    </div>
+    <div class="hero-right-content">
+      <div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        Now Accepting New Clients
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip">
+  <div class="stat-item">
+    <span class="stat-number">60+</span>
+    <div class="stat-label">Min Sessions</div>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">2</span>
+    <div class="stat-label">Specialized Modalities</div>
+  </div>
+  <div class="stat-item">
+    <span class="stat-number">100%</span>
+    <div class="stat-label">Personalized Sessions</div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-text reveal">
+    <p class="section-label">About Valley Touch Massage</p>
+    <h2 class="section-title">Your Local Therapist in <em>North Hollywood</em></h2>
+    <p class="section-body">
+      At Valley Touch Massage, every session is built around you. Whether you're dealing with chronic tension, muscle soreness, or just need to truly decompress — I take the time to understand what your body needs before we begin.
+    </p>
+    <p class="section-body">
+      Based right here in North Hollywood, I offer a calm, private studio experience that feels like a world away from the everyday. Your comfort, privacy, and results are my priority — every single visit.
+    </p>
+    <ul class="about-features">
+      <li><span class="feature-check">✓</span> Private, clean studio environment</li>
+      <li><span class="feature-check">✓</span> Personalized pressure & focus areas</li>
+      <li><span class="feature-check">✓</span> Serving the entire San Fernando Valley</li>
+      <li><span class="feature-check">✓</span> By appointment only — flexible scheduling</li>
+    </ul>
+  </div>
+  <div class="about-visual reveal">
+    <div class="about-card">
+      <p class="about-card-quote">
+        "I'll tailor every session to exactly what your body needs that day — because no two people, and no two visits, are ever the same."
+      </p>
+      <p class="about-card-sig">— Valley Touch Massage</p>
+    </div>
+    <div class="about-accent-box"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-header reveal">
+    <p class="section-label">What I Offer</p>
+    <h2 class="section-title">Therapeutic <em>Massage Services</em></h2>
+    <p class="section-body">Each modality is performed with focused technique, premium oils, and full attention to your comfort.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">🌊</div>
+      <h3 class="service-name">Swedish Massage</h3>
+      <p class="service-tagline">The ultimate stress reliever</p>
+      <p class="service-desc">Long, flowing strokes designed to relax your entire body, improve circulation, and melt away everyday tension. Perfect if you're new to massage or just need to unwind completely.</p>
+      <div class="service-price">$100<span>/ 60 min</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">💪</div>
+      <h3 class="service-name">Deep Tissue Massage</h3>
+      <p class="service-tagline">For serious muscle relief</p>
+      <p class="service-desc">Targeted pressure that reaches deeper layers of muscle and connective tissue. Ideal for chronic pain, stiffness, neck & shoulder tension, and recovery from physical activity.</p>
+      <div class="service-price">$100<span>/ 60 min</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="how-header reveal">
+    <p class="section-label">The Process</p>
+    <h2 class="section-title">Simple & <em>Stress-Free</em> Booking</h2>
+  </div>
+  <div class="steps reveal">
+    <div class="step">
+      <div class="step-num">01</div>
+      <h3 class="step-title">Choose Your Service</h3>
+      <p class="step-desc">Pick Swedish or Deep Tissue and select a date and time that works for your schedule. Booking takes less than 2 minutes.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <h3 class="step-title">Get Confirmed</h3>
+      <p class="step-desc">You'll receive an instant confirmation with everything you need to know before your visit — including the studio address.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <h3 class="step-title">Arrive & Unwind</h3>
+      <p class="step-desc">Come in, get comfortable, and let the tension go. Your only job is to relax — I'll handle the rest.</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:3rem;" class="reveal">
+    <a href="#booking" class="btn-primary">Book Your Session Now</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="testimonials-header reveal">
+    <p class="section-label">Client Reviews</p>
+    <h2 class="section-title" style="color:var(--cream);">What Clients Are <em style="color:var(--light-gold);">Saying</em></h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-quote">"Honestly the best massage I've had in the Valley. I left feeling like a completely different person."</p>
+      <p class="t-author">— M.R., North Hollywood</p>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-quote">"Deep tissue work was exactly what I needed after weeks of back pain. She actually listened to where it hurt. Highly recommend."</p>
+      <p class="t-author">— D.T., Burbank</p>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="t-stars">★★★★★</div>
+      <p class="t-quote">"Private, clean, professional. The Swedish massage was incredibly relaxing. Already booked my next session."</p>
+      <p class="t-author">— J.M., Studio City</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="booking-info reveal">
+    <p class="section-label">Book a Session</p>
+    <h2 class="section-title">Ready to <em>Feel Better?</em></h2>
+    <p class="section-body">Fill out the form and I'll confirm your appointment within a few hours. You can also text or call directly to ask any questions.</p>
+
+    <div class="info-item">
+      <div class="info-icon">📍</div>
+      <div>
+        <div class="info-text-title">Location</div>
+        <div class="info-text-body">Private studio in North Hollywood, CA. Address provided upon booking confirmation.</div>
+      </div>
+    </div>
+    <div class="info-item">
+      <div class="info-icon">🕐</div>
+      <div>
+        <div class="info-text-title">Hours</div>
+        <div class="info-text-body">Monday – Saturday: 10am – 8pm<br>Sunday: By request</div>
+      </div>
+    </div>
+    <div class="info-item">
+      <div class="info-icon">📱</div>
+      <div>
+        <div class="info-text-title">Contact</div>
+        <div class="info-text-body">Text or call: (818) 000-0000<br>Typically responds within a few hours</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="booking-form reveal">
+    <h3 class="form-title">Request a Booking</h3>
+    <p class="form-sub">By appointment only — we'll confirm your session within a few hours.</p>
+    <div class="form-row">
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="Your name" />
+      </div>
+      <div class="form-group">
+        <label>Phone / Text</label>
+        <input type="tel" placeholder="(818) 000-0000" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Service</label>
+      <select>
+        <option value="">Select a service...</option>
+        <option>Swedish Massage — $100 / 60 min</option>
+        <option>Deep Tissue Massage — $100 / 60 min</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Preferred Date</label>
+      <input type="date" />
+    </div>
+    <div class="form-group">
+      <label>Preferred Time</label>
+      <select>
+        <option value="">Select a time...</option>
+        <option>10:00 AM</option>
+        <option>11:00 AM</option>
+        <option>12:00 PM</option>
+        <option>1:00 PM</option>
+        <option>2:00 PM</option>
+        <option>3:00 PM</option>
+        <option>4:00 PM</option>
+        <option>5:00 PM</option>
+        <option>6:00 PM</option>
+        <option>7:00 PM</option>
+      </select>
+    </div>
+    <button class="btn-book" onclick="alert('Thank you! We\'ll confirm your session shortly.')">Request Appointment</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">Valley <span>Touch</span> Massage</div>
+      <p class="footer-tagline">Professional Swedish & Deep Tissue massage in a private North Hollywood studio. By appointment only.</p>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Services</div>
+      <ul>
+        <li><a href="#services">Swedish Massage</a></li>
+        <li><a href="#services">Deep Tissue Massage</a></li>
+        <li><a href="#booking">Book a Session</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Service Area</div>
+      <ul>
+        <li><a href="#">North Hollywood</a></li>
+        <li><a href="#">Burbank</a></li>
+        <li><a href="#">Studio City</a></li>
+        <li><a href="#">Toluca Lake</a></li>
+        <li><a href="#">Sherman Oaks</a></li>
+        <li><a href="#">Van Nuys</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 Valley Touch Massage. All rights reserved. North Hollywood, CA.</p>
+    <p class="footer-area">Serving the San Fernando Valley</p>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
